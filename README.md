@@ -105,3 +105,9 @@ Open `http://localhost/SCPMS_PHP/` in your browser (`includes/config.php` auto-d
 **Default Admin Credentials** (seeded by `database/career_placement.sql`):
 - **Email:** `admin@gmail.com`
 - **Password:** `admin123`
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
