@@ -1,0 +1,16 @@
+# Uploaded user and company runtime files (preserve uploads/.htaccess)
+uploads/companies/logos/*
+uploads/students/photos/*
+uploads/students/resumes/*
+uploads/admins/*
+!uploads/.htaccess
+!uploads/**/.gitkeep
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE / Editor folders
+.vscode/
+.idea/
